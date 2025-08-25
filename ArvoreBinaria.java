@@ -1,4 +1,4 @@
-package arvores;
+package arevores;
 
 public class ArvoreBinaria {
 	private int maiorVal;
@@ -109,6 +109,7 @@ public class ArvoreBinaria {
 		}
 		return raiz;
 	}
+	
 	private Nodo encontrarSucessor(Nodo nodo) {
 		while (nodo.esq != null) {
 			nodo = nodo.esq;
